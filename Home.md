@@ -1,0 +1,1 @@
+[Lose your Weight Faster by Exercising on an Empty Stomach?](https://www.healthfitns.com/fasted-cardio/)
